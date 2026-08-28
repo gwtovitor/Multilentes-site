@@ -1,16 +1,23 @@
+import styles from './wppBtn.module.scss';
 
-import styles from './wppBtn.module.scss'
+export default function WppBtn({ url }) {
+	function trackClick() {
+		if (window.dataLayer) {
+			window.dataLayer.push({ event: 'whatsapp_click', position: 'floating' });
+		}
+	}
 
-
-export default function WppBtn(){
-
-    function openWhatsapp(){
-        window.open("https://wa.link/ammyir", "_blank")
-    }
-
-    return(
-        <div className={styles.wpp}>
-            <img onClick={()=>{openWhatsapp()}} src='/assets/wpp/wpp.png' alt='Abrir conversa no WhatsApp'/>
-        </div>
-    )
+	return (
+		<a
+			className={styles.wpp}
+			href={url}
+			target="_blank"
+			rel="noreferrer"
+			aria-label="Falar agora com a Multilentes pelo WhatsApp"
+			onClick={trackClick}
+		>
+			<img src="/assets/wpp/wpp.png" alt="" />
+			<span>Fale conosco</span>
+		</a>
+	);
 }
