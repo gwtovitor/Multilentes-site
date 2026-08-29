@@ -9,20 +9,20 @@ const products = [
 	{
 		title: 'Óculos de grau',
 		text: 'Armações para diferentes estilos, com orientação para uma escolha confortável e segura.',
-		image: '/assets/ImageView/7.jpg',
-		alt: 'Seleção de armações de óculos de grau da Multilentes',
+		image: '/assets/ImageView/oculos-de-grau.jpeg',
+		alt: 'Cliente usando óculos de grau na Multilentes',
 	},
 	{
 		title: 'Óculos solares',
 		text: 'Modelos que unem proteção, conforto e personalidade para todos os momentos.',
-		image: '/assets/ImageView/8.jpg',
+		image: '/assets/ImageView/oculos-solares.jpeg',
 		alt: 'Cliente usando óculos solares na Ótica Multilentes',
 	},
 	{
 		title: 'Lentes de contato',
 		text: 'Opções das principais marcas, com atendimento especializado para sua rotina visual.',
-		image: '/assets/ImageView/5.png',
-		alt: 'Lentes de contato Biofinity da CooperVision',
+		image: '/assets/ImageView/lentes-de-contato.jpeg',
+		alt: 'Atendimento especializado em lentes de contato na Multilentes',
 	},
 ];
 
